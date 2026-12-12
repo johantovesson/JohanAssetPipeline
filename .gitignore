@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.bak
+*.blend1
+*.blend
+# render outputs
+*.png
+*.exr

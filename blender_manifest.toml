@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "johan_asset_pipeline"
+version = "0.1.0"
+name = "Johan Asset Pipeline"
+tagline = "Character animation and equipment pipeline tools"
+maintainer = "Johan"
+
+type = "add-on"
+
+blender_version_min = "5.0.0"
+
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
